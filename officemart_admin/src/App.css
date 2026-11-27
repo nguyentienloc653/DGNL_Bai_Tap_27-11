@@ -61,6 +61,72 @@ body {
   background: #991b1b;
 }
 
+.om-toolbar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.om-search {
+  flex: 1;
+  min-width: 0;
+  padding: 9px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font: 400 14px 'Inter', sans-serif;
+}
+
+.om-search:focus {
+  outline: 2px solid #b91c1c;
+  outline-offset: 1px;
+}
+
+.om-select {
+  padding: 9px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #fff;
+  font: 400 14px 'Inter', sans-serif;
+  color: #374151;
+}
+
+.om-select:focus {
+  outline: 2px solid #b91c1c;
+  outline-offset: 1px;
+}
+
+.om-pager {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.om-page-btn {
+  padding: 7px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #fff;
+  color: #374151;
+  font: 400 13.5px 'Inter', sans-serif;
+  cursor: pointer;
+}
+
+.om-page-btn:hover:not(:disabled) {
+  background: #f3f4f6;
+}
+
+.om-page-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.om-page-info {
+  font-size: 13.5px;
+  color: #4b5563;
+}
+
 .om-card {
   background: #fff;
   border-radius: 8px;
